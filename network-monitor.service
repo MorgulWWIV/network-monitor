@@ -1,0 +1,14 @@
+[Unit]
+Description=Python Network Monitor
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=@USER@
+WorkingDirectory=@DIR@
+ExecStart=/usr/bin/python3 @DIR@/network_monitor.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+[Install]
+WantedBy=multi-user.target

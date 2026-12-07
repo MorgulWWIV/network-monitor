@@ -1,0 +1,12 @@
+/devices.json
+/alerts.json
+/.gmail-app-password
+*.db
+*.db-*
+*.sqlite*
+*.tmp
+__pycache__/
+*.pyc
+*stable*
+*backup*
+.env

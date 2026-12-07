@@ -1,0 +1,51 @@
+{
+    "web": {
+        "host": "0.0.0.0",
+        "port": 8080,
+        "refresh_seconds": 10
+    },
+    "monitoring": {
+        "interval_seconds": 10,
+        "ping_timeout_seconds": 2,
+        "ping_count": 1,
+        "history_database": "network_history.db"
+    },
+    "devices": [
+        {
+            "name": "Router",
+            "host": "192.168.1.1",
+            "group": "Network",
+            "type": "lan"
+        },
+        {
+            "name": "Desktop PC",
+            "host": "192.168.1.100",
+            "group": "Computers",
+            "type": "lan"
+        },
+        {
+            "name": "File Server",
+            "host": "192.168.1.110",
+            "group": "Servers",
+            "type": "lan"
+        },
+        {
+            "name": "Printer",
+            "host": "192.168.1.120",
+            "group": "Printers",
+            "type": "lan"
+        },
+        {
+            "name": "Cloudflare DNS",
+            "host": "1.1.1.1",
+            "group": "Internet",
+            "type": "internet"
+        },
+        {
+            "name": "Google DNS",
+            "host": "8.8.8.8",
+            "group": "Internet",
+            "type": "internet"
+        }
+    ]
+}
