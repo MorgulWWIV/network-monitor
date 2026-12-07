@@ -10,6 +10,36 @@ A lightweight, self-hosted network monitor for Raspberry Pi and Linux. No third-
 - CSV export of ping history, uptime, outages and network health; device names included where applicable.
 - Browser-based configuration and automatic startup with systemd.
 
+## Screenshots
+
+### Main Dashboard
+Live device monitoring, network health,
+uptime statistics and response time graphs.
+
+![Network Monitor Dashboard](screenshots/dashboard.png)
+
+### Internet Outage Detection
+Color-coded indicators provide immediate
+visibility of network problems.
+
+![Network Outage Detection](screenshots/network-outage.png)
+
+### Device Configuration
+Manage monitored devices directly from your browser.
+
+![Device Configuration](screenshots/configuration.png)
+
+### Alert Configuration
+Configure Gmail notifications, daily summaries
+and database retention.
+
+![Alert Configuration](screenshots/alerts.png)
+
+### CSV Export
+Export historical monitoring data for further analysis.
+
+![CSV Export](screenshots/csv-export.png)
+
 ## Installation
 
 Requires Python 3.7+, systemd, ping (iputils-ping on Raspberry Pi OS), and sudo for service installation. Python 3.7 is supported for legacy installations but is end-of-life; use a maintained Python version for new systems.
