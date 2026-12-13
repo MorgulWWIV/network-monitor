@@ -2,6 +2,13 @@
 
 A lightweight, self-hosted network monitor for Raspberry Pi and Linux. No third-party Python packages required.
 
+## Latest version — v5.1.2
+
+- Color-coded HTML outage, recovery and reminder emails with plain-text fallback.
+- Alert timestamps use the Pi's local time zone, including daylight saving time.
+- Recovery notifications include the outage start time and human-readable downtime.
+- Existing database and CSV timestamps remain UTC.
+
 ## Features
 
 - Live web dashboard, ping latency graphs and 24-hour, 7-day and 30-day uptime.
@@ -67,7 +74,7 @@ unset password
 chmod 600 .gmail-app-password
 ```
 
-Open `/alerts`, enter the sender Gmail address and recipient, enable email alerts, save, and send a test email. Daily summaries are optional and use the Pi local time. Messages are queued when connectivity is unavailable and retried when internet and DNS are available. Gmail account policies may prevent app-password use.
+Open `/alerts`, enter the sender Gmail address and recipient, enable email alerts, save, and send a test email. Daily summaries are optional and use the Pi local time for scheduling. The Send Summary Now button queues a manual report. Outage and recovery emails display local timestamps; daily report periods remain UTC. Messages are queued when connectivity is unavailable and retried when internet and DNS are available. Gmail account policies may prevent app-password use.
 
 ## History and exports
 
